@@ -1,0 +1,1 @@
+To communicate securely with OpenXBL it is recommended that you transmit data over HTTPS. This addon uses PHP cURL with the latest SSL certs. Make sure your server is updated and supports HTTPS calls using cURL. If it does not please do so before installing this addon or it might not function properly. 
